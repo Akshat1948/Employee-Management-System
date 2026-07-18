@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+}
+
+/* Enable class-based dark mode in Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+html, body, #root {
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
